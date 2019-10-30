@@ -134,8 +134,8 @@ Running regression tests locally is a three step process. The first step builds 
 ```
 \> cd epanet
 \epanet>scripts\make.cmd
-\epanet>\scripts\before-nrtests.cmd
-\epanet>\scripts\run-nrtests.cmd
+\epanet>scripts\before-nrtests.cmd
+\epanet>scripts\run-nrtests.cmd
 ```
 
 ### Continuous Integration
