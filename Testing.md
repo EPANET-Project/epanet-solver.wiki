@@ -92,7 +92,7 @@ The `tests/outfile` folder contains the component tests for the epanet-output li
 
 
 ### Build and Execution
-The CMake build system for the EPANET project has been configured to be modular. Each individual test executable is a target with its own build configuration file with the exception of the net builder and reentrancy tests whos build configuration is found in `tests/CMakeLists.txt`. The build system has been configured with a build option for building tests. When it is selected (-DBUILD_TESTS=ON) the required Boost libraries are found (Boost v1.67.0), and the test executables are built and registered with the CTest test runner. The default value for the test build option is off (-DBUILD_TESTS=OFF).
+The CMake build system for the EPANET project has been configured to be modular. Each individual test executable is a target with its own build configuration file with the exception of the net builder and reentrancy tests whos build configuration is found in `tests/CMakeLists.txt`. The build system has been configured with a build option for building tests. When it is selected (`-DBUILD_TESTS=ON`) the required Boost libraries are found (Boost v1.67.0), and the test executables are built and registered with the CTest test runner. The default value for the test build option is off (`-DBUILD_TESTS=OFF`).
 
 The `make.cmd` helper script has been written to perform these build steps and execute the tests locally using the test runner. To run it requires that CMake, Visual Studio Build Tools, and Boost are installed. Once the development environment has been configured the following simple command builds the project's component and unit tests in Debug configuration and executes them.    
 
