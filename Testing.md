@@ -1,4 +1,4 @@
-### Definitions:
+### Definitions
 
 Application Programming Interface (API) -- A set of functions that allow creation of applications that access the library components features.
 
