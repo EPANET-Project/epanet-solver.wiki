@@ -1,4 +1,5 @@
-Definitions:
+## Definitions:
+
 Application Programming Interface (API) -- A set of functions that allow creation of applications that access the library components features.
 
 Adaptive Software Quality Management -- An iterative process where software quality is observed, deficiencies are identified and corrected, and software quality is improved over time.
