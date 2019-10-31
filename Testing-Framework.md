@@ -73,7 +73,7 @@ Preparing a software release involves finalizing changes made to the source code
 In the sections that follow each major component associated with EPANET testing framework will be described.  
 
 
-### Component and Unit Testing:
+### Component and Unit Testing
 Component and unit tests are source files that get compiled into individual executables that automatically perform many rigorous checks on the EPANET Toolkit and Output libraries. They require Boost libraries to build and run. The component tests check the functionality of the EPANET Toolkit and Output APIs. There are also a small number of unit tests that target individual software objects that will be expanded going forward. The project is configured to register tests with a test runner as they are built to make executing them more convenient.
 
 Both the component and unit tests have been written using the Boost Unit Testing Framework and other Boost libraries -- including Boost System, Thread, and File System -- to perform various checks. Boost libraries are high quality, freely available, open source, and fully documented.
