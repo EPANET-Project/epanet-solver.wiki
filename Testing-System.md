@@ -141,8 +141,9 @@ Running regression tests locally is a three step process. The first step builds 
 ### Continuous Integration
 Regression testing is even more useful when running under Continuous Integration (CI) linked with the code repository. This way code can be checked for regressions during pull request review prior to being merged. Under CI the build and tests execute automatically on a remote build worker. Appveyor is a third party CI provider that is easily integrated with GitHub. For the EPANET project Appveyor has been configured to save a receipt with test results when regression tests pass or the SUT benchmark archives when they fail. This is useful for maintaining QA/QC records, inspection of results, debugging, and for keeping rolling development benchmarks updated.
 
+
 ### Maintenance SOPs  
-See `epanet-nrtests` repository for maintenance SOPs.
+See [Wiki/Regression Testing SOPs](https://github.com/michaeltryby/epanet-nrtests/wiki/Regression-Testing-SOPs)
 
 
 ## Conclusions
