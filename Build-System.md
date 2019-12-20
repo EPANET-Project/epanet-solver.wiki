@@ -60,7 +60,7 @@ The commands above can be modified to meet different build requirements. To buil
 | clean        | Removes all generated files                             |
 
 
-Options are available to further customize a build, see Table 3. For example, the following commands can be used to generate Toolkit documentation.
+Options are available to further customize a build, see Table 3. For example, the following commands can be used to generate Toolkit documentation provided `doxygen` has been installed.
 
 ```
 \epanet>cmake -DBUILD_DOCS=ON .\build
