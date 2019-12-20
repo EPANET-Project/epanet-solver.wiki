@@ -64,7 +64,7 @@ Options are available to further customize a build, see Table 3. For example, th
 
 ```
 \epanet>cmake -DBUILD_DOCS=ON .\build
-\epanet>cmake --build ./build --config Release --target doxygen
+\epanet>cmake --build .\build --config Release --target doxygen
 ```
 
 
