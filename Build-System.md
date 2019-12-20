@@ -86,7 +86,7 @@ Build artifacts can be accessed directly from the `build\install` folder using t
 \epanet>cmake --build .\build --config Release --target package
 ```
 
-The `epanet-solver` project can easily be included in another `CMake` based project using the target import scripts found in the `install\cmake` folder by including the following commands in the project `CMakeLists.txt` file.
+The `epanet-solver` project can easily be included in another `CMake` based project using the target import scripts found in the `install\cmake` folder by including the following commands in your project `CMakeLists.txt` file.
 
 ```
 set(epanet2_DIR "<path to install>/cmake")
