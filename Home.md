@@ -1,2 +1,1 @@
-Welcome to the USEPA's EPANET wiki!
-
+Welcome to the epanet-solver wiki!
